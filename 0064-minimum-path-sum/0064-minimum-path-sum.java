@@ -10,7 +10,7 @@ class Solution {
     } int f(int i,int j, int [][]grid,int[][]dp){
         if(i==0 && j==0){
             return grid[i][j];
-        }if(i<0 || j<0) return Integer.MAX_VALUE;
+        }
 
         if(dp[i][j]!=-1){
             return dp[i][j];
