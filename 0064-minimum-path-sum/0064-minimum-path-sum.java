@@ -9,17 +9,13 @@ class Solution {
                     dp[i][j]=grid[i][j];
                     continue;
                 }
-                int up=Integer.MAX_VALUE;
-                int left=Integer.MAX_VALUE;
+                int up=(int)1e9; int left=(int) 1e9;
                 if(i>0){
                     up=grid[i][j]+dp[i-1][j];
-                }if(j>0){
+                } if(j>0){
                     left=grid[i][j]+dp[i][j-1];
-                } 
-                dp[i][j]=Math.min(up,left);
+                } dp[i][j]=Math.min(up,left);
             }
-        } return dp[m-1][n-1];
-   
+        }return dp[m-1][n-1];
     }
-    
 }
